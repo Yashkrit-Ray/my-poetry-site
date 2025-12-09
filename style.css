@@ -1,0 +1,95 @@
+body {
+  font-family: "Georgia", serif;
+  background: #050509;
+  color: #e6e6f0;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 0 18px rgba(150, 150, 255, 0.3);
+}
+
+.subtitle {
+  color: #aaa;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.poem-grid {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.poem-card {
+  background: radial-gradient(circle at top left, #2b2148, #151520);
+  padding: 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #f5f5ff;
+  font-size: 1.2rem;
+  transition: 0.25s ease;
+  border: 1px solid rgba(150, 150, 255, 0.25);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.poem-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.6);
+  border-color: rgba(200, 200, 255, 0.5);
+}
+
+.poem-page {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.poem-title {
+  font-size: 2.3rem;
+  margin-bottom: 5px;
+}
+
+.poem-date {
+  color: #999;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.poem-body p {
+  margin: 15px 0;
+  white-space: pre-wrap;
+  font-size: 1.2rem;
+}
+
+.back {
+  text-decoration: none;
+  color: #bbb;
+  font-size: 0.95rem;
+  margin-left: 20px;
+}
+
+.back:hover {
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #666;
+  font-size: 0.85rem;
+}
